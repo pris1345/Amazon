@@ -33,7 +33,7 @@ export function addToCart(productId) {
   });
   saveToStorage();
 }
-export function remeoveFromCart(productId) {
+export function removeFromCart(productId) {
   const newCart = [];
   cart.forEach((cartItem) => {
     if (cartItem.productId !== productId) {
