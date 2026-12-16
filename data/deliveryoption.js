@@ -15,3 +15,11 @@ export const deliveryOptions = [
     priceCents: 999,
   },
 ];
+
+export function getDeliveryOption(deliveryOptionId) {
+  let deliveryOption =
+    deliveryOptions.find(
+      (option) => String(option.id) === String(deliveryOptionId),
+    ) ?? deliveryOptions[0];
+  return deliveryOption || deliveryOption[0];
+}
