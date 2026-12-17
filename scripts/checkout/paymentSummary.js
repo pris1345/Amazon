@@ -52,4 +52,6 @@ export function renderPaymentSummary() {
 
   document.querySelector(".js-payment-summary").innerHTML = paymentSummaryHTML;
 }
-renderPaymentSummary();
+if (document.querySelector(".js-payment-summary")) {
+  renderPaymentSummary();
+}
